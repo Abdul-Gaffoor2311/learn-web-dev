@@ -1,0 +1,38 @@
+/* ============================================
+   LESSON 2: Your First CSS File
+   ============================================
+   CSS syntax:   selector { property: value; }
+   Change the values below, save, refresh browser.
+   ============================================ */
+
+body {
+    font-family: Arial, sans-serif;   /* text font */
+    max-width: 700px;                 /* page won't stretch too wide */
+    margin: 0 auto;                   /* centers the page */
+    padding: 20px;                    /* space INSIDE the edges */
+    background-color: #f4f4f9;        /* TODO: try a new color, e.g. #e0f2ff */
+    color: #222;                      /* text color */
+}
+
+header {
+    background-color: #4a6fa5;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;               /* rounded corners */
+    text-align: center;
+}
+
+/* TODO 1: style the h2 headings - give them a color
+   Hint:  h2 { color: #4a6fa5; }  */
+
+/* TODO 2: add padding and a background color to <section> */
+
+/* TODO 3 (CHALLENGE): when you hover over a list item,
+   change its color.
+   Hint:  li:hover { color: ...; }  */
+
+footer {
+    text-align: center;
+    margin-top: 40px;                 /* space ABOVE the footer */
+    color: #777;
+}

@@ -1,0 +1,39 @@
+<!-- LESSON 3: Forms - how users send you data.
+     Come back to this one after finishing lessons 1 & 2. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<body>
+    <h1>Contact Me</h1>
+
+    <!-- A <form> groups inputs. Each input needs a <label>
+         so screen readers (and users!) know what it's for. -->
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="topic">Topic:</label>
+        <select id="topic" name="topic">
+            <option value="hello">Just saying hi</option>
+            <option value="work">Work opportunity</option>
+            <option value="question">Question</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+
+    <!-- TODO: create a style.css file next to this one and
+         link it (same way as lesson 2) to make this form look
+         nice - spacing between fields, a styled button. -->
+</body>
+</html>
